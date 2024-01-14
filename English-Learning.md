@@ -34,6 +34,15 @@
 - 所有格 + none
 - 動詞/介係詞 + 受格
 
+反身代名詞通常可以解釋成靠自己或是親自的意思
+
+[english cool | personal pronoun ](https://english.cool/personal-pronoun/)
+
+- another : 己經提到的東⻄以外的另一個+單數名詞 / 修飾單數名詞
+- other : 己經提到的東⻄以外的其他+複數名詞
+- Others = other + noun
+
+[english cool | another vs other vs the-other](https://english.cool/another-other-the-other/)
 
 ## 形容詞副詞
 ## 動名詞

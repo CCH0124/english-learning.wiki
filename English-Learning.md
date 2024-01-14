@@ -17,7 +17,21 @@
 ## 分詞形容詞
 ## 分詞構句
 ## 關係代名詞
-## 人稱帶名詞
+## 人稱代名詞
+
+
+|人稱 | 主格 | 受格 | 所有格 | 所有代名詞 | 反身代名詞
+|-- | -- | -- | -- | -- | --
+|單數 | I | me | my | mine | myself
+||you | you | your | yours | yourself
+||he | him | his | his | himself
+||she | her | her | hers | herself
+||it | it | its | its | itself
+|複數 | we | us | our | ours | ourselves
+||you | you | your | yours | yourselves
+||they | them | their | theirs | themselves
+
+
 ## 形容詞副詞
 ## 動名詞
 ## 不定詞動名詞

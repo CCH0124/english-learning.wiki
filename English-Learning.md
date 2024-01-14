@@ -36,7 +36,7 @@
 
 受格部分是接受動作者
 
-反身代名詞通常可以解釋成靠自己或是親自的意思
+反身代名詞通常可以解釋成靠自己或是親自的意思，反身代名詞通常會作為動詞或介系詞的受詞，主詞和受詞會是同一對象
 
 [english cool | personal pronoun ](https://english.cool/personal-pronoun/)
 

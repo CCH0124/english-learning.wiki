@@ -31,6 +31,9 @@
 ||you | you | your | yours | yourselves
 ||they | them | their | theirs | themselves
 
+- 所有格 + none
+- 動詞/介係詞 + 受格
+
 
 ## 形容詞副詞
 ## 動名詞

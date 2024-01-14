@@ -34,6 +34,8 @@
 - 所有格 + none
 - 動詞/介係詞 + 受格
 
+受格部分是接受動作者
+
 反身代名詞通常可以解釋成靠自己或是親自的意思
 
 [english cool | personal pronoun ](https://english.cool/personal-pronoun/)

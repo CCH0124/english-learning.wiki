@@ -24,8 +24,8 @@
 |-- | -- | -- | -- | -- | --
 |單數 | I | me | my | mine | myself
 ||you | you | your | yours | yourself
-||he | him | his | his | himself
-||she | her | her | hers | herself
+||he(男) | him | his | his | himself
+||she(女) | her | her | hers | herself
 ||it | it | its | its | itself
 |複數 | we | us | our | ours | ourselves
 ||you | you | your | yours | yourselves

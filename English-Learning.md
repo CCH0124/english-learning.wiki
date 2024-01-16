@@ -51,3 +51,33 @@
 ## 不定詞動名詞
 ## 比較級
 
+
+
+- 很多：much, a lot, far, a great deal
+- 一點點：slightly, a little, a bit
+- 加強語氣：even, still 甚至
+
+句型
+
+`The 比較級..., the 比較級...` : 越...就越...
+
+`The 比較級 the better` : 越...越好
+
+`be superior to...` : 比⋯優越
+
+`be inferior to ...` : 比⋯差勁
+
+`be senior to...` : 比...年長/地位高/資深的
+
+`be junior to...` : 比⋯⋯年輕/地位低 / 資歷淺
+
+`動詞 … the most` : 最⋯⋯
+
+`動詞 … the least`: 最不⋯⋯
+
+`more 比較 / less`: 比較不
+
+`most 最 / least`: 最不
+
+[english cool | adverbs](https://english.cool/comparative-superlative-adverbs/)
+[english cool | adjectives](https://english.cool/comparative-superlative-adjectives/)

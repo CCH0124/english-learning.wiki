@@ -124,6 +124,16 @@ Will + V-ing
 
 [english cool | Future conrinuous Tense | 未來進行式](https://english.cool/future-continuous-tense/)
 
+### 完成進行式
+
+
+[english cool | Perfect conrinuous Tense | 完成進行式](https://english.cool/perfect-continuous-tenses/)
+
+
+### 簡單式
+
+[english cool | Simple Tense | 完成進行式](https://english.cool/simple-tenses/)
+
 ## 主被動語態
 ## 連接詞
 ## 分詞形容詞

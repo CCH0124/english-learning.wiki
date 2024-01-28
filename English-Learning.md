@@ -136,6 +136,12 @@ Will + V-ing
 
 ## 主被動語態
 ## 連接詞
+
+### Whereas
+
+[english cool | Whereas](https://english.cool/whereas-while-2/)
+
+
 ## 分詞形容詞
 ## 分詞構句
 ## 關係代名詞

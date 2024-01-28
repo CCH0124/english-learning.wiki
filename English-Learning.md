@@ -61,6 +61,69 @@ will have + P.P.
 
 [english cool | Perfect Tense | 完成式 ](https://english.cool/perfect-tenses/)
 
+### 進行式
+
+**現在進行式**
+
+*現在正在發生的某件事*，即*現在正在進行的動作*，如果某個動作在現在持續了一段時間，可以用現在進行式來表達。場景
+
+- 說話當下正在發生的事
+- 逐漸發生的改變
+- 未來計劃
+
+```
+# 肯定
+is / am / are + V-ing
+# 否定
+is / am / are + not
+# 疑問句型 
+Is / Am / Are + V-ing
+```
+
+關鍵字:
+- now
+- right now
+- at the moment
+- at present 
+- etc.
+
+[english cool | Presentconrinuous Tense | 現在進行式](https://english.cool/present-continuous-tense/)
+
+**過去進行式**
+
+*過去某段時間正在進行的某件事*，指某動作在過去某段時間內正在進行的動作或狀態。
+
+```
+# 肯定
+was / were + V-ing
+# 否定
+was / were + not + V-ing
+# 疑問句
+Was /Were + V-ing
+```
+
+可搭配 when / while 
+
+[english cool | Past conrinuous Tense | 過去進行式](https://english.cool/past-continuous-tense/)
+
+**未來進行式**
+
+*未來某段時間正在進行某件事*，場景
+
+- 未來某段時間將在進行的動作
+- 確定的未來計劃
+
+```
+# 肯定句
+will be + V-ing 
+# 否定句
+will + not + V-ing /  won’t  + V-ing
+# 疑問句
+Will + V-ing
+```
+
+[english cool | Future conrinuous Tense | 未來進行式](https://english.cool/future-continuous-tense/)
+
 ## 主被動語態
 ## 連接詞
 ## 分詞形容詞

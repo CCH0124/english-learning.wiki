@@ -135,8 +135,99 @@ Will + V-ing
 [english cool | Simple Tense | 完成進行式](https://english.cool/simple-tenses/)
 
 ## 主被動語態
+
 ## 連接詞
 
+連接詞與介係詞關係
+
+- 連接詞 + 句子
+- 介係詞 + 名詞
+
+### 因果關係
+
+連接詞:
+- because 因為
+- since 因為
+- as 因為
+
+介系詞: 
+- because of  由於
+- due to 由於
+- owing to
+
+### 轉折
+
+連接詞:
+- although 雖然...
+- even though 雖然...
+- though
+- even though
+
+介系詞:
+- despite 儘管...
+- in spite of 儘管...
+
+### 時間
+連接詞:
+- when
+- while 當...的時候
+- since 自從...
+- as soon as 一...就
+- before ...之前
+- after ...之後
+- by the time 直到...為止
+- util 直到...為止
+
+介系詞:
+- during 在...期間
+- by 到...為止
+- util 到...為止
+- following ...之後
+- before ...之前
+- after ...之後
+- since 自從...
+
+### 條件
+連接詞:
+- unless 除非...
+- in case (that) 萬一..., 以防...
+
+介系詞:
+- without 沒有...
+- in case of 萬一發生
+- In the event of 萬一發生
+
+### 目的
+
+連接詞:
+- so that  為了
+- in order that 為了
+
+介係詞:
+- so as to + 原V 為了
+
+### 除外
+連接詞:
+execpt that 除了...以外
+
+介係詞:
+except (for) 除了...以外
+
+### 其它
+連接詞:
+- given that 考慮到
+- considering 考慮到
+- whether  不管是否
+- as if 彷彿...
+- as though 彷彿...
+- as 像
+
+介係詞:
+- given 考慮到
+- considering 考慮到
+- regardless of 不管...
+- like 像是...
+- as 作為
 ### Whereas
 
 [english cool | Whereas](https://english.cool/whereas-while-2/)

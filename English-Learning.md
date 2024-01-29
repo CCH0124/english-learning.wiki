@@ -138,6 +138,8 @@ Will + V-ing
 
 ## 連接詞
 
+[english cool | conjunctions | 連接詞](https://english.cool/conjunctions/)
+
 連接詞與介係詞關係
 
 - 連接詞 + 句子

@@ -149,6 +149,8 @@ Will + V-ing
 - because 因為
 - since 因為
 - as 因為
+- In that 基於..
+- Now that 既然;
 
 介系詞: 
 - because of  由於
@@ -228,10 +230,21 @@ except (for) 除了...以外
 - regardless of 不管...
 - like 像是...
 - as 作為
+
 ### Whereas
 
 [english cool | Whereas](https://english.cool/whereas-while-2/)
 
+
+### 相關連接詞
+
+- Not only ...A...but (also) ...B.... : 不但...而且
+
+- Both ...A... and ...B.... : 兩者都
+
+- Either ...A... or ...B.... : AB其一
+
+- Neither ...A... nor ...B.... : 兩者都不
 
 ## 分詞形容詞
 ## 分詞構句

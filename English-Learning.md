@@ -222,6 +222,7 @@ except (for) 除了...以外
 - given that 考慮到
 - considering 考慮到
 - whether  不管是否
+  - [english.cool | whether](https://english.cool/whether/)
 - as if 彷彿...
 - as though 彷彿...
 - as 像

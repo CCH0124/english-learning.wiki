@@ -29,4 +29,10 @@ hold my own. 堅持...
   * based on facts.(用事實來證明某件事是真的)
   * You have to study to do well in English.
 
+## Say & Tell & Hear & Listen
 
+* Say
+  * Repeat
+* Tell
+* Hear
+* Listen

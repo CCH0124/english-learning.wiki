@@ -19,3 +19,14 @@ hold up. 讓你等待 = waiting / something is making you wait
 hold up. robbery
 
 hold my own. 堅持...
+
+## must & have to
+
+* must
+  * believe something is True. (如果相信他是真的那就是真的)
+  * People must believe in God.
+* hava to 
+  * based on facts.(用事實來證明某件事是真的)
+  * You have to study to do well in English.
+
+

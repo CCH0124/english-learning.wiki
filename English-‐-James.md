@@ -80,6 +80,30 @@ s = P3
 > She **is** stupid.
 > The dogs **are** loud.
 
+### Passive
+
+1. Passive
+  * 不知道動作是誰做的
+    * The house was built 20 years ago.
+  * 不在乎／不重視執行者是誰
+    * My wallet was stolen.
+  * 強調「受影響的對象（受詞）
+  * 委婉語氣／淡化直接責任（Soften the blow）
+
+2. Active vs Passive
+  * James wrote this message.（焦點在執行者 James）
+  * This message was written by James.（原本的受詞 This message 變成主詞，成為關注焦點；動作執行者放在 by ... 之後，甚至可省略） 
+
+被動語態的核心公式為：**Subject + Be 動詞 + 過去分詞（Past Participle, p.p.）**
+
+|時態	|被動結構公式 |	例句|
+|---|---|---|
+|現在式 (Present)|	主詞 + is / am / are + p.p.	|The message is written.|
+|過去式 (Past)|	主詞 + was / were + p.p.	|The message was written.|
+|未來式 (Future)|	主詞 + will be + p.p.	|The message will be written.|
+|現在完成式 (Present Perfect)|	主詞 + have / has been + p.p.	|The lesson has been thought up.|
+
+
 ## phrasal verb
 
 ### up
@@ -140,6 +164,23 @@ phrasal verb:
   * apple
   * switch to other side
     * Turn over a new leaf（改過自新／展開新的一頁）
+
+### Phrase & Clause
+
+1. Phrase
+  * a sentence fragment with a verb or a noun. but not both.
+  * example
+    * pick up
+    * move out
+    * show off
+    * make out
+2. Clause
+  * a sentence fragment with verb & noun.
+  * pair (two things)
+    * independant clause (獨立子句) (stand alone)
+      * I ate dinner when I got home. (Independent Clause + Dependent Clause)
+    * dependent clause (從屬子句) (need independant clause to make sense)
+      * When I got home, I ate dinner. (Dependent Clause + Independent Clause)
 
 ## Idioms
 
